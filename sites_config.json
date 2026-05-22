@@ -1,0 +1,16 @@
+{
+    "sites": {
+        "OneFS": {
+            "url": "https://10.61.0.15:8080",
+            "session": "sessions\\OneFS.json",
+            "username": "admin",
+            "password": "a"
+        },
+        "Unix400": {
+            "url": "https://10.50.2.196",
+            "session": "sessions\\Unix400.json",
+            "username": "admin",
+            "password": "nBHd1nas!"
+        }
+    }
+}
