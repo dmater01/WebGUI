@@ -1,2 +1,30 @@
+﻿# Virtual Environments
 Lib/
+bin/
+include/
+pyvenv.cfg
+.venv/
+env/
+ENV/
 
+# Playwright & Browser Drivers
+.cache/
+ms-playwright/
+
+# Secrets & Configuration
+.env
+.env.local
+*.json.local
+secret_config.json
+
+# Python Artifacts & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# System Files
+Thumbs.db
+Desktop.ini
+$Recycle.Bin/
